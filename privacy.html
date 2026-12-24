@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ElevateVid privacy policy</title>
+<meta name="description" content="How the ElevateVid Chrome extension handles your information. No server: recordings go only to your own Google Drive and YouTube.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/elevatevid-icon.png">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/elevatevid-icon.png" alt="" width="34" height="34" style="border-radius:9px"><span>Elevate<b>Vid</b></span></a>
+  <nav class="nav"><a href="index.html">Home</a><a href="index.html#features">Features</a><a href="index.html#how">How it works</a><a href="support.html">Support</a><a href="privacy.html" aria-current="page">Privacy</a></nav>
+</div></header>
+<div class="wrap"><article class="doc">
+<h1>ElevateVid privacy policy</h1>
+<p class="meta">Last updated: 24 December 2026</p>
+<p>This policy explains what the ElevateVid Chrome extension (“ElevateVid”) does with your information. ElevateVid is made by Seyi Multi-Service &amp; Co. Ltd (“SeyiDev”, “we”), Ogun State, Nigeria.</p>
+<div class="okbox"><b>In short:</b> ElevateVid has no server. Your recordings and account details go only to your own organisation’s Google Drive and YouTube channel, and are kept on your own computer. SeyiDev never receives, sees, stores, sells or shares them.</div>
+
+<h2>1. How ElevateVid works</h2>
+<p>Each organisation connects ElevateVid to its <b>own</b> Google Cloud project, its own Google Drive and, optionally, its own YouTube channel. ElevateVid runs entirely inside your Chrome browser and talks directly to Google’s services. There is no ElevateVid or SeyiDev server in between.</p>
+
+<h2>2. Information ElevateVid handles</h2>
+<div class="tablewrap"><table>
+<tr><th>Information</th><th>Why</th><th>Where it goes</th></tr>
+<tr><td><b>Screen, camera and audio recordings</b> (including the sound of a tab you record, such as an online meeting)</td><td>The purpose of the extension: to record and save what you choose to record</td><td>Your organisation’s Google Drive folder and/or YouTube channel. A temporary copy stays on your computer until it is safely uploaded.</td></tr>
+<tr><td><b>Google account email address</b></td><td>To show which account is connected, and to check that a personal invitation link is used by the person it was sent to</td><td>Stored only in Chrome on your computer, and in your organisation’s members file in its own Google Drive</td></tr>
+<tr><td><b>Google sign-in tokens</b> (access and refresh tokens)</td><td>To upload to Google Drive and stream to YouTube on your behalf</td><td>Stored only in Chrome on your computer. Team members receive the organisation’s access from their admin in an encrypted key.</td></tr>
+<tr><td><b>Settings</b> (organisation name, colours, recording preferences, the team list)</td><td>So ElevateVid works the way your admin set it up</td><td>Chrome on your computer, and your organisation’s own Google Drive</td></tr>
+<tr><td><b>Invitation emails</b> (admin only, optional)</td><td>To send team members their links</td><td>Sent through the admin’s own Gmail, Brevo or Resend account</td></tr>
+</table></div>
+<p>ElevateVid does <b>not</b> collect browsing history, does not read the content of web pages, does not use analytics or advertising, and does not track you. It only records a screen, window, tab or sound after you click <b>Start recording</b> and choose what to share, and Chrome shows that recording is in progress.</p>
+
+<h2>3. How we use information</h2>
+<p>Information is used only to provide ElevateVid’s features: recording, saving to your Google Drive, streaming to your YouTube channel, and managing your organisation’s team. We do not sell or transfer user data to third parties. We do not use it for any purpose unrelated to ElevateVid’s single purpose, or to determine creditworthiness or for lending. We do not use it for advertising.</p>
+
+<h2>4. Google user data</h2>
+<p>ElevateVid requests only the Google permissions it needs:</p>
+<ul>
+  <li><b>Google Drive</b> (<code>drive.file</code>): access only to files and folders that ElevateVid itself creates. It cannot see your other Drive files.</li>
+  <li><b>YouTube</b> (<code>youtube</code>, only if your admin turns on YouTube Live): to create and manage your live broadcasts and streams.</li>
+  <li><b>Gmail send</b> (optional, admin only): to send invitation emails from the admin’s account.</li>
+  <li><b>Basic profile</b> (<code>openid</code>, <code>email</code>): to know which Google account is connected.</li>
+</ul>
+<p>ElevateVid’s use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Data from Google APIs is used only to provide ElevateVid’s features to you, is not transferred to anyone else, and is never read by people at SeyiDev.</p>
+
+<h2>5. Browser permissions</h2>
+<div class="tablewrap"><table>
+<tr><th>Permission</th><th>What it is used for</th></tr>
+<tr><td>desktopCapture</td><td>Showing Chrome’s “choose what to share” box and recording the screen, window or tab you pick</td></tr>
+<tr><td>tabCapture</td><td>Recording the sound of the tab you started ElevateVid from (for example a meeting), so other people’s voices are included</td></tr>
+<tr><td>storage, unlimitedStorage</td><td>Keeping settings, and a safety copy of a recording until it is saved to Google Drive</td></tr>
+<tr><td>identity, identity.email</td><td>Signing in with Google, and checking that an invitation link is used by the right person</td></tr>
+<tr><td>offscreen</td><td>Finishing uploads in the background after the recording window closes</td></tr>
+<tr><td>notifications</td><td>Telling you when a recording is saved or needs attention</td></tr>
+<tr><td>alarms</td><td>Retrying uploads after a lost connection, and checking your admin’s settings</td></tr>
+<tr><td>tabs</td><td>Opening ElevateVid’s own pages and recognising your personal activation link</td></tr>
+<tr><td>Access to googleapis.com, upload.youtube.com, and (optional) Gmail, Brevo and Resend</td><td>Talking to Google Drive, YouTube and the admin’s email service</td></tr>
+</table></div>
+
+<h2>6. Storage, security and retention</h2>
+<p>Recordings are kept in your Google Drive and YouTube for as long as you keep them there. The temporary copy on your computer is deleted once the upload is confirmed. Sign-in tokens stay in Chrome until you disconnect or remove ElevateVid. All connections to Google use HTTPS. Keys shared with team members are encrypted.</p>
+
+<h2>7. Your choices</h2>
+<ul>
+  <li>Choose what to record each time, and turn the microphone, computer sound and camera on or off.</li>
+  <li>Disconnect Google Drive or YouTube in ElevateVid’s settings.</li>
+  <li>Revoke ElevateVid’s Google access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  <li>Remove ElevateVid at <code>chrome://extensions</code>. This deletes its data from your computer. Your recordings stay in your Drive and YouTube until you delete them there.</li>
+</ul>
+<p>Your organisation (the admin who invited you) controls its Google Drive folder and YouTube channel. Contact your admin about recordings stored there.</p>
+
+<h2>8. Children</h2>
+<p>ElevateVid is intended for organisations and is not directed at children under 13.</p>
+
+<h2>9. Changes</h2>
+<p>If this policy changes, we will update this page and the date at the top.</p>
+
+<h2>10. Contact</h2>
+<p>Seyi Multi-Service &amp; Co. Ltd (SeyiDev), Ogun State, Nigeria · WhatsApp <a href="https://wa.me/2348136883697">+234 813 688 3697</a> · <a href="https://seyimultiservice.com.ng/">seyimultiservice.com.ng</a></p>
+</article></div>
+<footer><div class="wrap">
+  <div>ElevateVid is made by SeyiDev (Seyi Multi-Service &amp; Co. Ltd), Ogun State, Nigeria.<br>© 2026 SeyiDev. Google Drive and YouTube are trademarks of Google LLC.</div>
+  <div class="links"><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="https://seyimultiservice.com.ng/">seyimultiservice.com.ng</a></div>
+</div></footer>
+</body>
+</html>

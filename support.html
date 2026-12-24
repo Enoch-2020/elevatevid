@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ElevateVid support</title>
+<meta name="description" content="Help with installing, setting up and using the ElevateVid screen recorder for Chrome.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/elevatevid-icon.png">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/elevatevid-icon.png" alt="" width="34" height="34" style="border-radius:9px"><span>Elevate<b>Vid</b></span></a>
+  <nav class="nav"><a href="index.html">Home</a><a href="index.html#features">Features</a><a href="index.html#how">How it works</a><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+<div class="wrap"><article class="doc">
+<h1>ElevateVid support</h1>
+<p class="meta">Help with installing, setting up and using ElevateVid.</p>
+<h2>Contact us</h2>
+<p>We usually reply within one working day (West Africa Time, UTC+1).</p>
+<div class="contact-cards">
+  <a href="https://wa.me/2348136883697?text=Hello%20SeyiDev%2C%20I%20need%20help%20with%20ElevateVid"><b>WhatsApp</b><span>+234 813 688 3697</span></a>
+  <a href="https://seyimultiservice.com.ng/"><b>Website</b><span>seyimultiservice.com.ng</span></a>
+</div>
+<p>Please tell us: your Chrome version (⋮ → Help → About Google Chrome), whether you are the admin or a team member, what you clicked, and the exact message ElevateVid showed. A screenshot helps. <b>Never send us your Client secret, passwords or sign-in codes.</b></p>
+<h2>Getting started</h2>
+<ol>
+  <li><b>Install:</b> add ElevateVid from the Chrome Web Store (or Load unpacked from the download your admin sent) and pin it to the toolbar.</li>
+  <li><b>Admin, one time:</b> create a free Google Cloud project; enable the <b>Google Drive API</b> (and the <b>YouTube Data API v3</b> for live streaming); set up and <b>publish</b> the consent screen; create a <b>Web application</b> OAuth client with the redirect address ElevateVid shows; paste the Client ID and secret into ElevateVid’s setup wizard.</li>
+  <li><b>Admin:</b> choose the Google Drive folder, add your organisation’s details, and invite your team in <b>Settings → People &amp; keys</b>.</li>
+  <li><b>Team member:</b> open your personal link and click <b>Activate</b>.</li>
+  <li><b>Record:</b> click the ElevateVid button → <b>Start recording</b>. Stop with <b>Stop &amp; save</b> or <code>Alt+Shift+R</code>.</li>
+</ol>
+<div class="okbox">The complete step-by-step <b>ElevateVid Installation Guide (A to Z)</b>, with screenshots, comes with ElevateVid. Ask your admin for it, or message us on WhatsApp.</div>
+<h2>Common questions</h2>
+<details class="faq"><summary>Other people’s voices in my meeting are not recorded</summary><p>Go to the meeting tab first, then click the ElevateVid button (or press <code>Alt+Shift+R</code> on that tab) with <b>Computer &amp; meeting sound</b> turned on. The menu should say “everyone’s voices in this meeting will be recorded”. Chrome only lets an extension record a tab’s sound when it is started from that tab. For meetings in a desktop app (Zoom or Teams app), on Windows choose <b>Entire screen</b> and tick <b>Share system audio</b>. Using headphones avoids voices being recorded twice.</p></details><details class="faq"><summary>YouTube is not connecting</summary><p>Open <b>Settings → Destinations</b> and click <b>Check YouTube setup (step by step)</b>. It shows the first step that fails and how to fix it. The most common causes: the <b>YouTube Data API v3</b> is enabled in a different Google Cloud project from your Client ID; the YouTube box was not ticked on the Google sign-in screen; live streaming is not yet enabled at <code>youtube.com/features</code> (it can take 24 hours the first time); or a Google Workspace admin has turned YouTube off.</p></details><details class="faq"><summary>“Access blocked”, “Error 403: access_denied” or “Google hasn’t verified this app”</summary><p>In Google Cloud → Google Auth Platform → Audience, click <b>Publish app</b>, or add the account as a Test user. If Google says it hasn’t verified the app, click <b>Advanced → Go to ElevateVid (unsafe)</b>. This is normal, because it is your organisation’s own Google Cloud app.</p></details><details class="faq"><summary>“Redirect URI mismatch” when connecting Google Drive</summary><p>Add the exact address shown on ElevateVid’s setup page (“Show me how…” → Copy) to your OAuth client’s <b>Authorized redirect URIs</b>. For the folder install it is <code>https://llhfghnmpinejaiinjmajkiclffgcffb.chromiumapp.org/</code>. The Chrome Web Store version shows its own address.</p></details><details class="faq"><summary>Google Drive stopped working on the main computer</summary><p>Open <b>Settings → Google Drive</b> and click <b>Reconnect Google Drive</b>, or <b>Start again from the beginning</b> to use your saved keys or new ones. Then send everyone their <b>Updating key</b> from People &amp; keys if ElevateVid asks you to.</p></details><details class="faq"><summary>A team member’s link says it is already used on another computer</summary><p>Each link works on one computer. The admin opens <b>People &amp; keys</b> and clicks <b>Reset link</b> for that person.</p></details><details class="faq"><summary>There is no sound in my recording</summary><p>Check that the microphone is on in the ElevateVid menu and allowed in Chrome. On Mac, allow Chrome in <b>System Settings → Privacy &amp; Security → Screen &amp; System Audio Recording</b>, then restart Chrome.</p></details><details class="faq"><summary>How do I update ElevateVid?</summary><p>Chrome Web Store installs update by themselves. For the folder install, open the <b>Updating key</b> your admin sends you and follow the Update screen. Never click <b>Remove</b> on the Extensions page while recordings are still uploading.</p></details><details class="faq"><summary>How do I remove ElevateVid and its access?</summary><p>Remove it from <code>chrome://extensions</code>. To revoke its Google access, go to <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> and remove your organisation’s ElevateVid app. Your recordings stay in your Google Drive and YouTube.</p></details>
+<h2>Keyboard shortcuts</h2>
+<div class="tablewrap"><table><tr><th>Shortcut</th><th>Action</th></tr>
+<tr><td><code>Alt+Shift+R</code></td><td>Start or stop recording</td></tr>
+<tr><td><code>Alt+Shift+P</code></td><td>Pause or resume</td></tr></table></div>
+<p>Change them at <code>chrome://extensions/shortcuts</code>.</p>
+</article></div>
+<footer><div class="wrap">
+  <div>ElevateVid is made by SeyiDev (Seyi Multi-Service &amp; Co. Ltd), Ogun State, Nigeria.<br>© 2026 SeyiDev. Google Drive and YouTube are trademarks of Google LLC.</div>
+  <div class="links"><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="https://seyimultiservice.com.ng/">seyimultiservice.com.ng</a></div>
+</div></footer>
+</body>
+</html>
